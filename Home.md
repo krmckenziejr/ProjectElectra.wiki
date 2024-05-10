@@ -1,1 +1,3 @@
-Welcome to the ProjectElectra wiki!
+# Project Electra
+
+Project Electra is a rather complex multifaceted project dealing with, most simply put, electrical and electrochemical measurements. There are three Sub-Projects to Project Electra, however, only the first two will be made open-source and publicly available for a variety of reasons including the third's complexity, multi-field integration, primarily its potential for in its completed state to be a revolutionary commercial product, as well as a few other reasons. I would not suggest trying to devise what sub-project 3 is as it is ridiculously unlikely that even given Sub-Projects 1 & 2 knowledge Sub-Project 3 is related tangentially and non-linearly. 
